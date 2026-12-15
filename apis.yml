@@ -1,0 +1,28 @@
+aid: mapricot
+name: Mapricot
+description: 'Mapricot is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/mapricot/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-14'
+modified: '2026-12-14'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://mapricot.com
+- type: Documentation
+  url: https://api.mapricot.com/openapi.json
+x-submission-notes: OpenAPI at api.mapricot.com/openapi.json 200; docs mapricot.com/docs; llms.txt; MCP
+  api.mapricot.com/mcp (registry com.mapricot/mapricot)
+x-submission-probe: root 200/fake 404 unless noted in reason
