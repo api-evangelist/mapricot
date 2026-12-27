@@ -72,13 +72,30 @@ Mapricot provides map tiles, geocoding, places, routing, and IP geolocation APIs
 
 Everything profiled for Mapricot is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mapricot/](https://apis.io/providers/mapricot/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (6)
 
-- [Mapricot API](https://apis.io/apis/mapricot/mapricot-api/) — Geocoding, places, routing, IP geolocation, and map tiles API.
+- [Mapricot Account API](https://apis.io/apis/mapricot/mapricot-account-api/) — The Account API from Mapricot, for account.
+- [Mapricot Geocoding API](https://apis.io/apis/mapricot/mapricot-geocoding-api/) — The Geocoding API from Mapricot, for geocoding.
+- [Mapricot IP Geolocation API](https://apis.io/apis/mapricot/mapricot-ip-geolocation-api/) — The IP Geolocation API from Mapricot, for ip geolocation.
+- [Mapricot Map tiles API](https://apis.io/apis/mapricot/mapricot-map-tiles-api/) — The Map tiles API from Mapricot, for map tiles.
+- [Mapricot Places API](https://apis.io/apis/mapricot/mapricot-places-api/) — The Places API from Mapricot, for places.
+- [Mapricot Routing API](https://apis.io/apis/mapricot/mapricot-routing-api/) — The Routing API from Mapricot, for routing.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Mapricot Agentic Access](https://apis.io/agentic-access/mapricot/mapricot-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Costing](https://apis.io/schemas/mapricot/mapricot-costing/)
 
 #### JSON-LD (1)
 
@@ -121,32 +138,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.0** — developing · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 49.8** — developing · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
 | Discoverability | 83.9 |
-| Contract quality | 7.9 |
-| Contract governance | 79.1 |
+| Contract quality | 55.6 |
+| Contract governance | 22.0 |
 | Operational transparency | 9.5 |
-| Developer ergonomics | 66.0 |
-| Access clarity | 51.5 |
+| Developer ergonomics | 61.3 |
+| Access clarity | 53.2 |
 
-**Agent readiness 29.1** — agent-ready
+**Agent readiness 53.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | signal |
 | Agent Card | — |
@@ -156,7 +173,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
